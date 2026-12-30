@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+issueTrackerURL = "https://github.com/Slexom/animal-feeding-trough/issues"
+license = "MIT"
+
+[[mods]]
+modId = "animal_feeding_trough"
+version = "1.2.2"
+displayName = "Animal Feeding Trough"
+authors = "Slexom"
+description = '''
+-
+'''
+iconFile = "icon.png"
+
+[[dependencies.animal_feeding_trough]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.animal_feeding_trough]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.4.0.4-beta,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "mixins.animal_feeding_trough.json"
